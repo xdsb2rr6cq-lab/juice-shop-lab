@@ -7,6 +7,7 @@
 - Docker
 - Docker Compose
 - OWASP Juice Shop
+- ci/cd
 
 ## Как запустить
 ```bash
